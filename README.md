@@ -1,0 +1,2 @@
+# chess
+java ile satranc
